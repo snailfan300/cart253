@@ -12,6 +12,7 @@ it is cart253
 # prototypes
 <h2>FINAL PROTOTYPE: "Longevity"</h2>
 <p>Project based on chronic fatigue and fading bubbles. Controls using the space bar only. When pressed, bubbles with a limited lifespan will be created, which eventually fade with time.</p>
+<p>Reflective journals for the development of this project can be found towards the bottom of the <a href="https://snailfan300.github.io/cart253/journal.html">text journal page</a>.</p>
 
 >- Project description is available <a href="https://github.com/snailfan300/cart253/tree/main/prototypes/final-prototype">here</a>
 >- Running project can be found <a href="https://snailfan300.github.io/cart253/prototypes/final-prototype/">here</a>

@@ -16,6 +16,4 @@ A somewhat simpler project about the feeling of losing yourself to chronic fatig
 
 ## License
 
-This bit could include the license you want to apply to your work. For example:
-
 > This project is licensed under a Creative Commons Attribution ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)) license with the exception of libraries and other components with their own licenses.

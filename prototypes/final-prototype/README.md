@@ -8,7 +8,7 @@ JOEL P.
 
 A somewhat simpler project about the feeling of losing yourself to chronic fatigue, even in spite of your best efforts. Bubbles are created with the *space bar*, and have a limited "lifespan" as they slowly but visible fade out and shrink. All bubbles shift in color the longer they exist, and the color of new bubbles is mapped to the current amount of existing ones. This project lives *solely* on player input, and without a hand in the creation of bubbles, there will be nothing on the canvas; a ruthless cycle, almost, of how everything fizzles out, even when you're trying to prevent it by creating more.
 
-<img src="images/i_coverbubbles_ss.png">
+<img src="https://github.com/snailfan300/cart253/blob/main/Images/i_coverbubbles_ss.png">
 
 ## Attribution
 

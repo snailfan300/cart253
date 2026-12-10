@@ -10,6 +10,16 @@ it is cart253
 
 
 # prototypes
+<h2>FINAL PROTOTYPE: "Longevity"</h2>
+<p>Project based on chronic fatigue and fading bubbles. Controls using the space bar only. When pressed, bubbles with a limited lifespan will be created, which eventually fade with time.</p>
+
+>- Project description is available <a href="https://github.com/snailfan300/cart253/tree/main/prototypes/final-prototype">here</a>
+>- Running project can be found <a href="https://snailfan300.github.io/cart253/prototypes/final-prototype/">here</a>
+>- Code can be found <a href="https://github.com/snailfan300/cart253/blob/main/prototypes/final-prototype/js/script.js">here</a>
+
+<img src="Images/i_coverbubbles_ss.png">
+
+
 <h2>INSTRUCTIONS PROTOS</h2>
 <p> All are Javascript prototypes built using the <a href="https://p5js.org">P5 library.</a> </p>
 <hr>

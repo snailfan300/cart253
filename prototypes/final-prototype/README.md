@@ -1,23 +1,19 @@
-# TITLE OF PROJECT
+# "LONGEVITY"
 
-AUTHOR NAME
+JOEL P.
 
-[View this project online](URL_FOR_THE_RUNNING_PROJECT)
+[View this project online](https://snailfan300.github.io/cart253/prototypes/final-prototype/)
 
-## Description
+## DESCRIPTION:
 
-This description should help the reader understand what the program is, anything they should know to be able to experience it (controls, special features, etc.), and what the desired user experience is. For example:
+A somewhat simpler project about the feeling of losing yourself to chronic fatigue, even in spite of your best efforts. Bubbles are created with the *space bar*, and have a limited "lifespan" as they slowly but visible fade out and shrink. All bubbles shift in color the longer they exist, and the color of new bubbles is mapped to the current amount of existing ones. This project lives *solely* on player input, and without a hand in the creation of bubbles, there will be nothing on the canvas; a ruthless cycle, almost, of how everything fizzles out, even when you're trying to prevent it by creating more.
+
+<img src="https://github.com/snailfan300/cart253/blob/main/Images/i_coverbubbles_ss.png">
 
 ## Attribution
 
-This bit should attribute any code, assets or other elements used taken from other sources. For example:
-
-> - This project uses [p5.js](https://p5js.org).
-> - The clown image is a capture of the clown from the Apple emoji character set.
-> - The barking sound effect is "single dog bark 1" by crazymonke9 from freesound.org: https://freesound.org/people/crazymonke9/sounds/418107/
+> - This project uses [the p5.js Javascript library](https://p5js.org).
 
 ## License
-
-This bit could include the license you want to apply to your work. For example:
 
 > This project is licensed under a Creative Commons Attribution ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)) license with the exception of libraries and other components with their own licenses.

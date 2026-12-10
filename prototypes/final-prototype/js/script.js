@@ -1,36 +1,29 @@
 /**
- * title
- * name
+ * "Longevity"
+ * Joel P.
  *
- * desc
+ * Project about chronic fatigue and decaying bubbles. Heavy emphasis on the project's decay mechanic; without user input, the project eventually goes blank. All bubbles created will color shift, and new bubbles created will be color mapped to the current population of existing bubbles. More so meant to be abstract.
  */
 
 "use strict";
 
-const object = {
+const object = { // sets up the keycode for the space bar, as well as a starting hue for my hue variable, which otherwise returns pure white for the first instance (very jarring)
   hues: 0,
   keyNumber: 32,
 };
 
-let bubbles = [];
+let bubbles = []; // array that holds all bubble objects
 
-function setup() {
+function setup() { // uses hsb color mode so that the hue can be shifted/calculated very easily
   createCanvas(1200, 900);
   ellipseMode(CENTER);
   colorMode(HSB);
-
-  //    let x = random(0, 400);
-  //    let y = random(0, 400);
-  //    let size = random(60, 120);
-  //    let velocityX = random(-7, 7);
-  //    let velocityY = random(-7, 7);
-  //    let hues = random(0, 360);
 }
 
-function draw() {
+function draw() { // background has a very faint alpha to give all moving bubbles a slight "afterimage"
   background(0, 0, 0, 0.4);
 
-  for (let bubble of bubbles) {
+  for (let bubble of bubbles) { // calls all functions related to creating, moving, and expiring
     bubble.create();
 
     bubble.move();
@@ -42,17 +35,16 @@ function draw() {
     bubble.lossVelocity();
   }
 
-  for (let i = 0; i < bubbles.length; i++) {
+  for (let i = 0; i < bubbles.length; i++) { // if the size OR opacity of an individual bubble is less than or equal to zero, splice it from the array. this saves on space, and also allows map() to work correctly (instead of having invisible bubbles everywhere contributing to the population count) additionally, bubble size will continue to grow negatively if not spliced, which has the opposite intended effect
     if (bubbles[i].size <= 0 || bubbles[i].opac <= 0) {
       bubbles.splice(i, 1);
     }
   }
 
-  //change hue of each element in the array?
   bubbles.forEach(hueChange);
 }
 
-function hueChange(hue) {
+function hueChange(hue) { // maps the colors of the newest bubble instances to the current population count
   object.hues = map(bubbles.length, 0, 300, 0, 360) + random(-50, 10);
 
   for (let i = 0; i < bubbles.length; i++) {
@@ -103,7 +95,7 @@ class bubbleClass {
     this.y += this.velocityY;
   }
 
-  boundaries() {
+  boundaries() { // checks canvas edges and allows bubbles to bounce off when colliding
     if (this.x < 0 || this.x > width) {
       this.velocityX = this.velocityX * -1;
     }
@@ -113,16 +105,17 @@ class bubbleClass {
     }
   }
 
-  decrease() {
+  decrease() { // lowers size and opacity with time. increases hue, which visibly appears as any bubble cycling through the spectrum
     this.size = this.size - 0.2;
     this.hues = this.hues + 0.5;
     this.opac -= 0.0003;
   }
 
-  lossVelocity() {
+  lossVelocity() { // slowly lowers velocity with time
     this.velocityX = this.velocityX * 0.996;
     this.velocityY = this.velocityY * 0.996;
 
+    // uses absolute value to account for positive and negative velocity, which both occur
     if (abs(this.velocityX) < 0.01) {
       this.velocityX = 0;
     }

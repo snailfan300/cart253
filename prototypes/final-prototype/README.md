@@ -13,6 +13,7 @@ A somewhat simpler project about the feeling of losing yourself to chronic fatig
 ## Attribution
 
 > - This project uses [the p5.js Javascript library](https://p5js.org).
+> - ["Key"](https://open.spotify.com/track/2TQU6iZxD9UwUkA0fGgfsX) composed by *C418* for the game *Minecraft*.
 
 ## License
 
